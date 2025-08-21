@@ -1,0 +1,62 @@
+body, h1, h2, p {
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  font-family:Roboto;
+  background: url('https://ik.imagekit.io/tn6vgqje2/assignment4/todolistbg%20(2).webp?updatedAt=1755621985713') no-repeat center center/cover;
+  color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+
+.subtitle {
+  font-size: 1rem;
+  margin-bottom: 25px;
+}
+
+
+
+h2 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #ffcc66;
+}
+
+
+.description {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+
+.start-btn {
+  background: orange;
+  border: none;
+  color: white;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.link {
+  margin-top: 15px;
+  font-size: 0.85rem;
+  color: #cccccc;
+  text-decoration: underline;
+  cursor: pointer;
+}
